@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/kopon-logo.png" alt="KOPON" width="150">
+  <img src="kopon-logo.png" alt="KOPON" width="150">
 </p>
 
 <h1 align="center">KOPON</h1>
@@ -26,7 +26,7 @@ Kayseri'de geliştirildi. Kayseri ve Çanakkale'deki evlerde kurulu ve çalış�
 ## Sistemin parçaları
 
 <p align="center">
-  <img src="assets/kopon-cihazlar.jpg" alt="KOPON sensör, ünite ve KOPON TV" width="900">
+  <img src="kopon-cihazlar.jpg" alt="KOPON sensör, ünite ve KOPON TV" width="900">
 </p>
 
 | Parça | Görevi |
@@ -55,7 +55,7 @@ flowchart LR
 ## KOPON TV
 
 <p align="center">
-  <img src="assets/kopon-tv-alarm.jpg" alt="KOPON TV alarm ekranı (canlandırma)" width="520">
+  <img src="kopon-tv-alarm.jpg" alt="KOPON TV alarm ekranı (canlandırma)" width="520">
 </p>
 
 Televizyonun HDMI girişine bağlanan küçük bir kutu. Sarsıntıyı kendi sensörüyle algılar ve uyarıyı, izlediğiniz yayının üstüne ekranda ve sesle getirir.
@@ -65,7 +65,7 @@ Televizyonun HDMI girişine bağlanan küçük bir kutu. Sarsıntıyı kendi sen
 ## Canlı KOPON ağı
 
 <p align="center">
-  <img src="assets/kopon-canli-ag.jpg" alt="koponline.com canlı KOPON ağı" width="900">
+  <img src="kopon-canli-ag.jpg" alt="koponline.com canlı KOPON ağı" width="900">
 </p>
 
 [koponline.com](https://www.koponline.com) üzerindeki canlı harita, KOPON ile korunan konutları ve cihazların anlık durumunu gösterir. Konumlar ilçe düzeyinde ve yaklaşık olarak gösterilir; kişisel bilgi yer almaz.
@@ -73,7 +73,7 @@ Televizyonun HDMI girişine bağlanan küçük bir kutu. Sarsıntıyı kendi sen
 ## Gizlilik
 
 <p align="center">
-  <img src="assets/kopon-sizi-degil-yeri-dinler.jpg" alt="KOPON sizi değil, yeri dinler" width="420">
+  <img src="kopon-sizi-degil-yeri-dinler.jpg" alt="KOPON sizi değil, yeri dinler" width="420">
 </p>
 
 **KOPON sizi değil, yeri dinler.** Cihazlarda mikrofon, kamera ya da konum takibi yoktur. Merkeze yalnızca cihazların çalışma durumu ve sarsıntı ölçümleri gider.
